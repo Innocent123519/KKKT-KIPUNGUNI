@@ -1,0 +1,2 @@
+// Auth routes
+const express = require('express');\nconst router = express.Router();\n\n// POST /api/v1/auth/login\nrouter.post('/login', (req, res) => {\n  res.json({ message: 'Login endpoint - implement login logic' });\n});\n\n// POST /api/v1/auth/register\nrouter.post('/register', (req, res) => {\n  res.json({ message: 'Register endpoint - implement registration logic' });\n});\n\n// POST /api/v1/auth/logout\nrouter.post('/logout', (req, res) => {\n  res.json({ message: 'Logout endpoint - implement logout logic' });\n});\n\nmodule.exports = router;
